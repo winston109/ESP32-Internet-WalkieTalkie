@@ -6,7 +6,7 @@ const char* ssid = "ESP32-WALKIE";
 const char* password = "walkie123";
 
 WebServer server(80);
-l
+
 bool pttPressed = false;
 
 void handleRoot() {
@@ -16,7 +16,7 @@ void handleRoot() {
 <head>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ESP32 Walkie Talkie</title>
-<style>l
+<style>
 body {
   background: #202020;
   color: white;
@@ -43,6 +43,7 @@ button:active {
 <h2>ESP32 INTERNET WALKIE TALKIE</h2>
 <p id="status">READY</p>
 <button id="ptt">PUSH TO TALK</button>
+
 <script>
 const b = document.getElementById('ptt');
 const s = document.getElementById('status');
@@ -60,6 +61,7 @@ b.addEventListener('pointerdown', e => {
   e.preventDefault();
   sendPTT(1);
 });
+
 b.addEventListener('pointerup', () => sendPTT(0));
 b.addEventListener('pointerleave', () => sendPTT(0));
 b.addEventListener('pointercancel', () => sendPTT(0));
