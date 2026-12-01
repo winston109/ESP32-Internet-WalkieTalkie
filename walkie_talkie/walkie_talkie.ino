@@ -6,7 +6,7 @@ const char* ssid = "ESP32-WALKIE";
 const char* password = "walkie123";
 
 WebServer server(80);
-
+l
 bool pttPressed = false;
 
 void handleRoot() {
@@ -16,7 +16,7 @@ void handleRoot() {
 <head>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ESP32 Walkie Talkie</title>
-<style>
+<style>l
 body {
   background: #202020;
   color: white;
